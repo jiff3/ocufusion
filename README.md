@@ -30,6 +30,7 @@ This makes the repository a compact example of responsible multimodal prototype 
 - Modality ablation across seven modality combinations.
 - Streamlit dashboard with upload/sample case support.
 - Training, evaluation, confidence summaries, robustness metrics, and report export.
+- Model card documenting intended use, synthetic data assumptions, and limitations.
 
 ## Demo dataset
 
@@ -75,6 +76,8 @@ The fused representation feeds:
 - a class-probability head for low/moderate/high output;
 - a confidence estimate from predicted class probability;
 - a modality contribution gate for fundus, OCT, and tabular branches.
+
+See [MODEL_CARD.md](MODEL_CARD.md) for intended use, data assumptions, evaluation notes, and responsible-use boundaries.
 
 ## Missing-modality support
 
@@ -265,6 +268,7 @@ outputs/reports/
 ocufusion/
   app.py
   README.md
+  MODEL_CARD.md
   requirements.txt
   config/
     default.yaml
