@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tmp/
+.venv/
+venv/
+env/
+.env
+.DS_Store
+
+# Local runtime logs and caches
+outputs/streamlit*.log
+outputs/streamlit*.err
+outputs/figures/.matplotlib/
+
+# Local exported reports
+outputs/reports/*
+!outputs/reports/.gitkeep
+
+# Keep the synthetic demo dataset generated on demand.
+data/demo/fundus/*.png
+data/demo/oct/*.png
+data/demo/metadata.csv
+
+# Notebook checkpoints
+.ipynb_checkpoints/

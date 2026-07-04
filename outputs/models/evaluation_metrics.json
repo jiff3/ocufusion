@@ -1,0 +1,375 @@
+{
+  "checkpoint_path": "C:\\Users\\jiff1\\Desktop\\Multimodal retinal imaging\\ocufusion\\outputs\\models\\ocufusion_demo_model.pt",
+  "metadata_path": "C:\\Users\\jiff1\\Desktop\\Multimodal retinal imaging\\ocufusion\\outputs\\models\\splits\\test.csv",
+  "n_cases": 63,
+  "class_names": [
+    "low",
+    "moderate",
+    "high"
+  ],
+  "all_modalities": {
+    "regression": {
+      "mae": 0.14343329873822985,
+      "rmse": 0.18151750677734335,
+      "r2": -0.07866534300998751
+    },
+    "classification": {
+      "accuracy": 0.6666666666666666,
+      "balanced_accuracy": 0.3333333333333333,
+      "macro_f1": 0.26666666666666666,
+      "confusion_matrix": [
+        [
+          0,
+          11,
+          0
+        ],
+        [
+          0,
+          42,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ]
+      ]
+    },
+    "confidence": {
+      "average_confidence": 0.6622252748126075,
+      "low_confidence_threshold": 0.5,
+      "low_confidence_case_count": 0,
+      "low_confidence_mae": 0.0,
+      "high_confidence_mae": 0.14343329909301938,
+      "confidence_error_correlation": -0.06907490373745853,
+      "error_by_confidence_bin": [
+        {
+          "confidence_bin": "(0.55, 0.7]",
+          "mean_absolute_error": 0.14343329909301938
+        }
+      ]
+    }
+  },
+  "modality_robustness": {
+    "all_modalities": {
+      "regression": {
+        "mae": 0.14343329873822985,
+        "rmse": 0.18151750677734335,
+        "r2": -0.07866534300998751
+      },
+      "classification": {
+        "accuracy": 0.6666666666666666,
+        "balanced_accuracy": 0.3333333333333333,
+        "macro_f1": 0.26666666666666666,
+        "confusion_matrix": [
+          [
+            0,
+            11,
+            0
+          ],
+          [
+            0,
+            42,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ]
+        ]
+      },
+      "confidence": {
+        "average_confidence": 0.6622252748126075,
+        "low_confidence_threshold": 0.5,
+        "low_confidence_case_count": 0,
+        "low_confidence_mae": 0.0,
+        "high_confidence_mae": 0.14343329909301938,
+        "confidence_error_correlation": -0.06907490373745853,
+        "error_by_confidence_bin": [
+          {
+            "confidence_bin": "(0.55, 0.7]",
+            "mean_absolute_error": 0.14343329909301938
+          }
+        ]
+      }
+    },
+    "fundus_only": {
+      "regression": {
+        "mae": 0.1396444940141269,
+        "rmse": 0.17687950668727354,
+        "r2": -0.024247061287280935
+      },
+      "classification": {
+        "accuracy": 0.6666666666666666,
+        "balanced_accuracy": 0.3333333333333333,
+        "macro_f1": 0.26666666666666666,
+        "confusion_matrix": [
+          [
+            0,
+            11,
+            0
+          ],
+          [
+            0,
+            42,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ]
+        ]
+      },
+      "confidence": {
+        "average_confidence": 0.604786477391682,
+        "low_confidence_threshold": 0.5,
+        "low_confidence_case_count": 0,
+        "low_confidence_mae": 0.0,
+        "high_confidence_mae": 0.13964449436891646,
+        "confidence_error_correlation": -0.05269677349471103,
+        "error_by_confidence_bin": [
+          {
+            "confidence_bin": "(0.4, 0.55]",
+            "mean_absolute_error": 0.20433983206748962
+          },
+          {
+            "confidence_bin": "(0.55, 0.7]",
+            "mean_absolute_error": 0.1375233357558485
+          }
+        ]
+      }
+    },
+    "oct_only": {
+      "regression": {
+        "mae": 0.14111505886391987,
+        "rmse": 0.17710047492923006,
+        "r2": -0.026807758641062218
+      },
+      "classification": {
+        "accuracy": 0.6666666666666666,
+        "balanced_accuracy": 0.3333333333333333,
+        "macro_f1": 0.26666666666666666,
+        "confusion_matrix": [
+          [
+            0,
+            11,
+            0
+          ],
+          [
+            0,
+            42,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ]
+        ]
+      },
+      "confidence": {
+        "average_confidence": 0.4488253039973123,
+        "low_confidence_threshold": 0.5,
+        "low_confidence_case_count": 63,
+        "low_confidence_mae": 0.1411150594552358,
+        "high_confidence_mae": 0.0,
+        "confidence_error_correlation": -0.225301586425081,
+        "error_by_confidence_bin": [
+          {
+            "confidence_bin": "(0.4, 0.55]",
+            "mean_absolute_error": 0.1411150594552358
+          }
+        ]
+      }
+    },
+    "tabular_only": {
+      "regression": {
+        "mae": 0.14177427772018644,
+        "rmse": 0.17766426040482153,
+        "r2": -0.03335568846501347
+      },
+      "classification": {
+        "accuracy": 0.6666666666666666,
+        "balanced_accuracy": 0.3333333333333333,
+        "macro_f1": 0.26666666666666666,
+        "confusion_matrix": [
+          [
+            0,
+            11,
+            0
+          ],
+          [
+            0,
+            42,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ]
+        ]
+      },
+      "confidence": {
+        "average_confidence": 0.41690126960239715,
+        "low_confidence_threshold": 0.5,
+        "low_confidence_case_count": 63,
+        "low_confidence_mae": 0.14177427831150236,
+        "high_confidence_mae": 0.0,
+        "confidence_error_correlation": 0.21842153522466468,
+        "error_by_confidence_bin": [
+          {
+            "confidence_bin": "(0.4, 0.55]",
+            "mean_absolute_error": 0.14177427831150236
+          }
+        ]
+      }
+    },
+    "fundus_oct": {
+      "regression": {
+        "mae": 0.1416682902546156,
+        "rmse": 0.17934193400611406,
+        "r2": -0.05296367104212307
+      },
+      "classification": {
+        "accuracy": 0.6666666666666666,
+        "balanced_accuracy": 0.3333333333333333,
+        "macro_f1": 0.26666666666666666,
+        "confusion_matrix": [
+          [
+            0,
+            11,
+            0
+          ],
+          [
+            0,
+            42,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ]
+        ]
+      },
+      "confidence": {
+        "average_confidence": 0.6456911336807978,
+        "low_confidence_threshold": 0.5,
+        "low_confidence_case_count": 0,
+        "low_confidence_mae": 0.0,
+        "high_confidence_mae": 0.14166829060940517,
+        "confidence_error_correlation": -0.08361093583761216,
+        "error_by_confidence_bin": [
+          {
+            "confidence_bin": "(0.55, 0.7]",
+            "mean_absolute_error": 0.14166829060940517
+          }
+        ]
+      }
+    },
+    "fundus_tabular": {
+      "regression": {
+        "mae": 0.14111835840675566,
+        "rmse": 0.17876926792982634,
+        "r2": -0.04624986094062988
+      },
+      "classification": {
+        "accuracy": 0.6666666666666666,
+        "balanced_accuracy": 0.3333333333333333,
+        "macro_f1": 0.26666666666666666,
+        "confusion_matrix": [
+          [
+            0,
+            11,
+            0
+          ],
+          [
+            0,
+            42,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ]
+        ]
+      },
+      "confidence": {
+        "average_confidence": 0.6228400449904185,
+        "low_confidence_threshold": 0.5,
+        "low_confidence_case_count": 0,
+        "low_confidence_mae": 0.0,
+        "high_confidence_mae": 0.14111835876154522,
+        "confidence_error_correlation": -0.04593501570384973,
+        "error_by_confidence_bin": [
+          {
+            "confidence_bin": "(0.4, 0.55]",
+            "mean_absolute_error": 0.35274261236190796
+          },
+          {
+            "confidence_bin": "(0.55, 0.7]",
+            "mean_absolute_error": 0.13770506434863614
+          }
+        ]
+      }
+    },
+    "oct_tabular": {
+      "regression": {
+        "mae": 0.14003734255120867,
+        "rmse": 0.17590701449583832,
+        "r2": -0.013015301760764153
+      },
+      "classification": {
+        "accuracy": 0.6666666666666666,
+        "balanced_accuracy": 0.3333333333333333,
+        "macro_f1": 0.26666666666666666,
+        "confusion_matrix": [
+          [
+            0,
+            11,
+            0
+          ],
+          [
+            0,
+            42,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ]
+        ]
+      },
+      "confidence": {
+        "average_confidence": 0.47035234693496947,
+        "low_confidence_threshold": 0.5,
+        "low_confidence_case_count": 63,
+        "low_confidence_mae": 0.14003734266947185,
+        "high_confidence_mae": 0.0,
+        "confidence_error_correlation": -0.15257783163496355,
+        "error_by_confidence_bin": [
+          {
+            "confidence_bin": "(0.4, 0.55]",
+            "mean_absolute_error": 0.14003734266947185
+          }
+        ]
+      }
+    }
+  },
+  "figures": {
+    "predicted_vs_true": "C:\\Users\\jiff1\\Desktop\\Multimodal retinal imaging\\ocufusion\\outputs\\figures\\predicted_vs_true_biomarker_score.png",
+    "predicted_vs_true_score": "C:\\Users\\jiff1\\Desktop\\Multimodal retinal imaging\\ocufusion\\outputs\\figures\\predicted_vs_true_score.png",
+    "confusion_matrix": "C:\\Users\\jiff1\\Desktop\\Multimodal retinal imaging\\ocufusion\\outputs\\figures\\confusion_matrix.png",
+    "modality_ablation": "C:\\Users\\jiff1\\Desktop\\Multimodal retinal imaging\\ocufusion\\outputs\\figures\\modality_ablation_performance.png",
+    "modality_ablation_chart": "C:\\Users\\jiff1\\Desktop\\Multimodal retinal imaging\\ocufusion\\outputs\\figures\\modality_ablation_chart.png",
+    "confidence_vs_error": "C:\\Users\\jiff1\\Desktop\\Multimodal retinal imaging\\ocufusion\\outputs\\figures\\confidence_vs_error.png",
+    "demo_case_prediction": "C:\\Users\\jiff1\\Desktop\\Multimodal retinal imaging\\ocufusion\\outputs\\figures\\demo_case_prediction.png",
+    "dataset_summary": "C:\\Users\\jiff1\\Desktop\\Multimodal retinal imaging\\ocufusion\\outputs\\figures\\dataset_summary.png"
+  },
+  "predictions_path": "C:\\Users\\jiff1\\Desktop\\Multimodal retinal imaging\\ocufusion\\outputs\\models\\evaluation_predictions.csv"
+}

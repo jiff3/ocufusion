@@ -1,0 +1,41 @@
+project: OcuFusion
+source_config_path: C:\Users\jiff1\Desktop\Multimodal retinal imaging\ocufusion\outputs\models\training_config.yaml
+dataset:
+  metadata_path: C:\Users\jiff1\Desktop\Multimodal retinal imaging\ocufusion\data\demo\metadata.csv
+  source: demo
+  demo_dir: data/demo
+  external_dir: data/external
+  image_size: 224
+  n_cases: 420
+  train_cases: 294
+  validation_cases: 63
+  test_cases: 63
+  split_paths:
+    train: C:\Users\jiff1\Desktop\Multimodal retinal imaging\ocufusion\outputs\models\splits\train.csv
+    validation: C:\Users\jiff1\Desktop\Multimodal retinal imaging\ocufusion\outputs\models\splits\val.csv
+    test: C:\Users\jiff1\Desktop\Multimodal retinal imaging\ocufusion\outputs\models\splits\test.csv
+training:
+  epochs: 2
+  batch_size: 16
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  validation_split: 0.15
+  test_split: 0.15
+  seed: 42
+  device: cpu
+  random_modality_dropout: true
+  drop_fundus_prob: 0.15
+  drop_oct_prob: 0.15
+  regression_loss: SmoothL1Loss
+  classification_loss: CrossEntropyLoss
+model:
+  clinical_features: 7
+  fundus_embedding_dim: 128
+  oct_embedding_dim: 128
+  tabular_embedding_dim: 64
+  fusion_hidden_dim: 128
+  dropout: 0.25
+outputs:
+  checkpoint_path: C:\Users\jiff1\Desktop\Multimodal retinal imaging\ocufusion\outputs\models\ocufusion_demo_model.pt
+  history_path: C:\Users\jiff1\Desktop\Multimodal retinal imaging\ocufusion\outputs\models\training_history.csv
+  config_path: C:\Users\jiff1\Desktop\Multimodal retinal imaging\ocufusion\outputs\models\training_config.yaml

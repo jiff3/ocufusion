@@ -1,0 +1,33 @@
+project:
+  name: OcuFusion
+  seed: 42
+
+dataset:
+  source: demo
+  demo_dir: data/demo
+  external_dir: data/external
+  image_size: 224
+  fallback_to_demo: true
+
+training:
+  epochs: 10
+  batch_size: 32
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  validation_split: 0.15
+  test_split: 0.15
+  modality_dropout: true
+  drop_fundus_prob: 0.15
+  drop_oct_prob: 0.15
+
+model:
+  fundus_embedding_dim: 128
+  oct_embedding_dim: 128
+  tabular_embedding_dim: 64
+  fusion_hidden_dim: 128
+  dropout: 0.25
+
+outputs:
+  model_dir: outputs/models
+  report_dir: outputs/reports
+  figure_dir: outputs/figures
